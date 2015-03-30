@@ -1,0 +1,2 @@
+## Welcome to the Diviz wiki!
+### Diviz is a software for Diffusion Magnetic Resonance Imageing Based on the python programming language and the powerful module dipy we creat a GUI application which is based on on WxPython module and vtk for visualizing the medical images we hope to get Image processing better and let it for anyone , our goole is to share knowledge that is our belive.
